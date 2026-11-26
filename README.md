@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-donrulezz-pigeon-pitch-one-line-af06c6cf/rendelsu/u-donrulezz-pigeon-pitch-one-line-af06c6cf-entry/rank.svg)](https://make.fun/bounty/u-donrulezz-pigeon-pitch-one-line-af06c6cf/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-donrulezz-pigeon-pitch-one-line-af06c6cf)
 [![reward](https://make.fun/badge/u-donrulezz-pigeon-pitch-one-line-af06c6cf/rendelsu/u-donrulezz-pigeon-pitch-one-line-af06c6cf-entry/reward.svg)](https://make.fun/bounty/u-donrulezz-pigeon-pitch-one-line-af06c6cf?utm_source=github&utm_medium=readme&utm_campaign=u-donrulezz-pigeon-pitch-one-line-af06c6cf)
 
-A city pigeon pitches its statue-protection racket to investors: 400 clients paying in breadcrumbs, zero rent, zero churn — and defaulters get sat on.
+A flock of city pigeons pitches investors on protecting 400 statues from themselves: the statues pay in breadcrumbs, zero rent, zero churn — and defaulters get sat on.
 
 ## Run it
 
